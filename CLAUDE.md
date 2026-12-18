@@ -71,7 +71,7 @@ dotnet build src/FileSystemLister.sln
 dotnet test src/FileSystemLister.sln
 ```
 
-- Single target framework `net10.0-windows`, `WinExe`, `UseWindowsForms`, `RuntimeIdentifiers`
+- Single target framework `net11.0-windows`, `WinExe`, `UseWindowsForms`, `RuntimeIdentifiers`
   `win-x64`. This is a Windows only application, unlike the library it references.
 - All build properties live directly in `src/FileSystemLister/FileSystemLister.csproj`. There is no
   `Directory.Build.props` in this repository.
